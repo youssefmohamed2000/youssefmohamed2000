@@ -36,7 +36,7 @@
 ## 📫 Contact Me
 
 - 📧 Email: **yjoe7199@gmail.com**  
-- 📄 Resume: [View My CV](https://drive.google.com/file/d/1QvF0EJTbuWGqaObjdFJROxhuT-PQ-eed/view?usp=sharing)
+- 📄 Resume: [View My CV](https://drive.google.com/file/d/1qZjyK7nwD6_uoWn85_cLWyIDsakWVh-R/view?usp=sharing)
 
 ---
 
